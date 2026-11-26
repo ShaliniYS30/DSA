@@ -9,7 +9,7 @@ A collection of Data Structures and Algorithms problems solved in C++ as part of
 - Binary Search
 - Strings
 - Trees
-- Graphs (In Progress)
+- linked list(in progress)
 
 💻 Practice Platforms
 
