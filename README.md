@@ -21,7 +21,7 @@ A collection of Data Structures and Algorithms problems solved in C++ as part of
 🛠️ Tech Stack
 
 - Language: C++
-- Concepts: Data Structures, Algorithms, Problem Solving
+- Concepts: Data Structures, Algorithms, Problem Solving...
 
 🎯 Goals
 
